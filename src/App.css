@@ -127,6 +127,15 @@
   z-index: 0;
 }
 
+.hero-lightning-wrap {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
 .gradient-blob {
   position: absolute;
   border-radius: 50%;
@@ -177,7 +186,7 @@
 
 .hero-content {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   text-align: center;
   max-width: 800px;
 }
@@ -268,7 +277,7 @@
   bottom: 2rem;
   left: 50%;
   transform: translateX(-50%);
-  z-index: 1;
+  z-index: 2;
 }
 
 .mouse {
@@ -305,6 +314,13 @@
 /* Features Section */
 .features {
   padding: 6rem 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* Остальные блоки страницы — поверх фона */
+.about-company,
+.contact {
   position: relative;
   z-index: 1;
 }
@@ -608,6 +624,51 @@
 
 .code-tag {
   color: #f78c6c;
+}
+
+/* Team Section — Руководство и сотрудники */
+.team {
+  padding: 6rem 0;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.team-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+/* Страница «Руководство» — отдельная страница */
+.page-team {
+  min-height: 60vh;
+  padding-top: 6rem;
+}
+
+.page-breadcrumb {
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.page-breadcrumb a {
+  color: rgba(102, 126, 234, 0.95);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.page-breadcrumb a:hover {
+  color: #a5b4fc;
+}
+
+.page-breadcrumb-sep {
+  margin: 0 0.5rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.page-title {
+  margin-bottom: 1rem;
 }
 
 /* Contact Section */
